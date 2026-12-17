@@ -53,7 +53,9 @@ h1,h2,.brand,.face,.stats b{font-family:'Sora',system-ui,sans-serif}
 @keyframes cardIn{from{opacity:0;transform:rotateX(18deg) translateY(40px) scale(.96)}to{opacity:1;transform:none}}
 .card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
   background:linear-gradient(135deg,var(--teal),transparent 40%,var(--amber));
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55}
+-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;opacity:.55}
 .card h2{font-size:1.7rem;letter-spacing:-.01em;transform:translateZ(40px)}
 .muted{color:var(--muted);margin:4px 0 22px}
 
