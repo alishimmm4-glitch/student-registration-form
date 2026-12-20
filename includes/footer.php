@@ -10,6 +10,7 @@
         <a href="#register">Register</a>
         <a href="#departments">Departments</a>
         <a href="#contact">Contact</a>
+        <a href="admin.php">Admin</a>
       </div>
       <div>
         <h4>Departments</h4>

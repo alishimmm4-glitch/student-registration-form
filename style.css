@@ -182,3 +182,103 @@ html{scroll-padding-top:84px}
   .layout{padding-left:18px;padding-right:18px}
 }
 @media(min-width:601px) and (max-width:1024px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+
+/* ======== Unique features ======== */
+
+/* Form progress */
+.fp{display:flex;align-items:center;gap:12px;margin:-6px 0 20px}
+.fp-track{flex:1;height:6px;background:#E6EDF4;border-radius:99px;overflow:hidden}
+.fp-track i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--teal),var(--amber));transition:width .4s cubic-bezier(.2,.8,.2,1)}
+.fp span{font-size:.8rem;color:var(--muted);min-width:92px;text-align:right}
+
+/* Live validation tick */
+.field.valid::after{content:"✓";position:absolute;right:16px;top:16px;width:22px;height:22px;display:grid;place-items:center;
+  border-radius:50%;font-size:.8rem;font-weight:700;color:#fff;background:var(--teal);animation:pop .3s cubic-bezier(.2,.8,.2,1)}
+.field.select.valid::after{right:42px}
+.field.valid input,.field.valid select{border-color:rgba(14,143,131,.55)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+
+/* Student ID box */
+.idbox{display:flex;flex-direction:column;align-items:center;gap:6px;margin:0 0 20px;padding:18px;border-radius:18px;
+  background:linear-gradient(135deg,#E3F4F1,#FDF1DA);border:1.5px dashed rgba(14,143,131,.5);transform:translateZ(30px)}
+.idbox small{color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-size:.72rem}
+.idbox strong{font-family:'Sora',sans-serif;font-size:1.45rem;letter-spacing:.04em;color:var(--teal-d);word-break:break-all}
+.copy{border:1px solid var(--teal);background:#fff;color:var(--teal-d);padding:6px 16px;border-radius:999px;font:600 .85rem 'Figtree',sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.copy:hover{background:var(--teal);color:#fff}
+.actions{display:grid;gap:12px}
+.btn.ghost{background:#fff;color:var(--teal-d);border:1.5px solid var(--teal);box-shadow:none}
+.btn.ghost:hover{background:#E9F7F5;box-shadow:none}
+
+/* ---------- Admin ---------- */
+.admin{max-width:1180px;margin:0 auto;padding:36px 24px 70px}
+.admin-title{font-family:'Sora',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02em;margin-bottom:22px}
+.admin-links{display:flex;gap:10px;align-items:center}
+.admin-links a{color:var(--ink);text-decoration:none;padding:9px 14px;border-radius:10px;font-weight:500;transition:background .2s}
+.admin-links a:hover{background:#E9F7F5}
+.admin-links .cta-s{background:var(--ink);color:#fff}
+.admin-links .cta-s:hover{background:var(--teal-d)}
+.login-card{max-width:440px;margin:50px auto}
+.stat-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .3s,box-shadow .3s}
+.stat:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.stat small{color:var(--muted)}
+.stat b{display:block;font-family:'Sora',sans-serif;font-size:2.2rem;margin-top:4px}
+.stat b.sm{font-size:1.25rem;line-height:1.5;padding-top:12px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;margin-bottom:20px}
+.panel h3{font-family:'Sora',sans-serif;font-size:1.1rem;margin-bottom:16px}
+.bar-row{display:grid;grid-template-columns:190px 1fr 34px;align-items:center;gap:14px;padding:7px 0}
+.bar-row span{color:var(--muted);font-size:.95rem}
+.bar-row b{text-align:right}
+.track{height:10px;background:#EAF0F6;border-radius:99px;overflow:hidden}
+.track i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--teal),#35C2B3);transition:width .6s}
+.toolbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.search{display:flex;gap:8px;flex:1;min-width:240px;max-width:460px}
+.search input{flex:1;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:#F8FAFD;outline:none;transition:border-color .2s,box-shadow .2s}
+.search input:focus{border-color:var(--teal);box-shadow:0 0 0 4px rgba(14,143,131,.14)}
+.search button,.export{padding:12px 18px;border-radius:12px;border:0;font:600 .95rem 'Figtree',sans-serif;cursor:pointer;text-decoration:none;transition:transform .2s}
+.search button{background:var(--ink);color:#fff}
+.export{background:linear-gradient(135deg,var(--teal),#17B3A3);color:#fff}
+.search button:hover,.export:hover{transform:translateY(-2px)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;min-width:820px;font-size:.93rem}
+th{text-align:left;background:#F3F7FB;color:var(--muted);font-weight:600;padding:12px 14px;white-space:nowrap}
+td{padding:12px 14px;border-top:1px solid var(--line)}
+tbody tr{transition:background .2s}
+tbody tr:hover{background:#F2FBF9}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;background:#E3F4F1;color:var(--teal-d);font-weight:600;font-size:.85rem;white-space:nowrap}
+.empty{text-align:center;color:var(--muted);padding:30px}
+
+@media(max-width:700px){
+  .stat-cards{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:120px 1fr 28px;gap:10px}
+  .admin{padding:24px 18px 50px}
+}
+
+/* ---------- Print slip ---------- */
+@media print{
+  .topbar,.site-header,.hero,.footer,.bg,.section,.no-print{display:none!important}
+  body{background:#fff}
+  .layout{display:block;padding:0}
+  .tilt{transform:none!important}
+  .card{box-shadow:none;border:1.5px solid #12263A;animation:none}
+  .card::before{display:none}
+  .result::before{content:"Campus Portal — Registration Slip";display:block;text-align:center;font:700 1rem 'Sora',sans-serif;margin-bottom:14px}
+}
+
+/* Fix footer logo */
+.footer .brand .logo{
+  display:grid;
+  place-items:center;
+  width:36px;
+  height:36px;
+  padding:0;
+  border-radius:11px;
+  background:linear-gradient(135deg,var(--teal),#35C2B3);
+  color:#fff;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1;
+}
+.footer .brand:hover{transform:none;color:#fff}
+.footer .brand:hover .logo{transform:rotate(-12deg) scale(1.1)}
+.footer .brand:hover .logo{transform:rotate(-12deg) scale(1.1)}
